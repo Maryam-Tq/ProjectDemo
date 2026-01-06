@@ -1,5 +1,7 @@
-#ifndef SOCIAL_TYPES_H
-#define SOCIAL_TYPES_H
+#ifndef RAWEENAAMIR_HEADERFILE_H
+#define RAWEENAAMIR_HEADERFILE_H
+
+
 
 #include <string>
 using namespace std;
