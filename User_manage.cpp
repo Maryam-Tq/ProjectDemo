@@ -520,7 +520,7 @@ void displayUserMenu(const string& username) {
     cout << "Choice: ";
 }
 
-int main() {
+void userMenu() {
     UserManagement userManager;
     int choice;
 
@@ -716,5 +716,4 @@ int main() {
         }
     }
 
-    return 0;
 }
